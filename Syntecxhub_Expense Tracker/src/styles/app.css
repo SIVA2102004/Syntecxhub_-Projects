@@ -1,0 +1,8 @@
+/* App-level layout styles */
+.app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--bg-base);
+  transition: background var(--transition-slow);
+}

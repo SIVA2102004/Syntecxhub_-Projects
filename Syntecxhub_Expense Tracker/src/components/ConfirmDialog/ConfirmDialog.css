@@ -1,0 +1,58 @@
+.confirm-overlay {
+  z-index: 300;
+}
+
+.confirm-dialog {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px 32px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  animation: slideUp 0.2s ease;
+}
+
+.confirm-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.confirm-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.confirm-message {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.confirm-actions .btn {
+  min-width: 120px;
+  justify-content: center;
+}
+
+@media (max-width: 480px) {
+  .confirm-dialog {
+    padding: 32px 24px;
+  }
+  .confirm-actions {
+    flex-direction: column;
+  }
+  .confirm-actions .btn {
+    min-width: unset;
+    width: 100%;
+  }
+}

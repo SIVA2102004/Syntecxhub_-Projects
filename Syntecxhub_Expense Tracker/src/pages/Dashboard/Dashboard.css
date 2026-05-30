@@ -1,0 +1,19 @@
+.dashboard {
+  min-height: calc(100vh - 64px);
+  padding: 32px 0 60px;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 20px 0 48px;
+  }
+  .dashboard-container {
+    padding: 0 16px;
+  }
+}
